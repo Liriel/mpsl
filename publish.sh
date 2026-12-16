@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 # The Angular client is built inside each image (node stage), so there is
 # nothing to build on the dev machine first.
 
