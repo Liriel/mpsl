@@ -32,7 +32,6 @@ COPY Migrations/ ./Migrations/
 COPY Model/ ./Model/
 COPY Services/ ./Services/
 COPY ViewModels/ ./ViewModels/
-COPY wwwroot/ ./wwwroot/
 
 RUN dotnet publish -c release -o /app -r linux-arm --self-contained true --no-restore
 
