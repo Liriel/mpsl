@@ -79,7 +79,7 @@ if [[ ! -f "$CERT_PEM" || ! -f "$CERT_KEY" ]]; then
 fi
 
 if [[ $BUILD -eq 1 ]]; then
-    docker build -f Dockerfile.x64 -t "$IMAGE" .
+    docker build --pull -f Dockerfile.x64 -t "$IMAGE" .
 fi
 
 docker rm -f "$NAME" >/dev/null 2>&1 || true

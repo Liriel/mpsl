@@ -3,15 +3,15 @@
 # nothing to build on the dev machine first.
 
 # amd64
-docker build -f Dockerfile.x64 -t peach.heisl.org/mpsl-amd64 .
+docker build --pull -f Dockerfile.x64 -t peach.heisl.org/mpsl-amd64 .
 docker push peach.heisl.org/mpsl-amd64
 
 # arm64
-docker build -f Dockerfile.arm64v8 -t peach.heisl.org/mpsl-arm64 .
+docker build --pull -f Dockerfile.arm64v8 -t peach.heisl.org/mpsl-arm64 .
 docker push peach.heisl.org/mpsl-arm64
 
 # arm32
-docker build -f Dockerfile.arm32v7 -t peach.heisl.org/mpsl-arm32 .
+docker build --pull -f Dockerfile.arm32v7 -t peach.heisl.org/mpsl-arm32 .
 docker push peach.heisl.org/mpsl-arm32
 
 # manifest
